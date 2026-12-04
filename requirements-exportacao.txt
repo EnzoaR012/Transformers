@@ -1,0 +1,6 @@
+-r requirements.txt
+nbclient
+nbformat
+ipykernel
+playwright
+pypdf

@@ -1,0 +1,11 @@
+{
+  "python": "3.11.9",
+  "sistema": "Windows-10-10.0.26300-SP0",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "pytest": "9.2.0",
+  "threads_treino": 1,
+  "dispositivo": "cpu",
+  "comando": "python executar_notebook.py"
+}
